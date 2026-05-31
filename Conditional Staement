@@ -1,0 +1,39 @@
+#1.IF CONDITION(if condition becomes true then only if part will execute)
+age = 20
+if age >= 18:
+    print("Eligible for algonex")
+
+    #2.IF ELSE CONDITION
+    #(if condiion becomes false then else part will execute)
+    cgpa = 8.5
+    if cgpa >= 8.0:
+        print("Eligible for algonex")
+    else:
+        print("Not eligible for algonex")
+        #3.IF ELIF ELSE CONDITION
+        #(if condition becomes false then elif part will execute and if elif condition also becomes false then else part will execute)
+marks = 85
+if marks >= 90:
+    print("Grade A")
+elif marks >= 80:
+    print("Grade B")
+elif marks >= 70:
+    print("Grade C")
+else:
+    print("Grade D")
+    #4.NESTED IF CONDITION
+    cgpa = 8.5
+if cgpa >= 8.0:
+    print("Eligible for algonex")
+    if cgpa >= 9.0:
+        print("Eligible for algonex with scholarship")
+    else:
+        print("Not eligible for algonex with scholarship")
+        #5NESTED IF ELSE CONDITION
+marks = 85
+if marks >= 90:
+    print("Grade A")
+    if marks >= 95:
+        print("Excellent performance")
+    else:
+        print("Good performance")
